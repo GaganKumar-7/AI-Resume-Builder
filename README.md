@@ -1,4 +1,4 @@
-# AI Resume Builder using Google Gemini
+# AI Resume Builder using llama AI
 
 A modern, responsive, ATS-friendly AI Resume Builder that allows users to enter their professional details, sends the information to the Google Gemini API, and generates a professional resume that can be previewed, edited, and downloaded as a PDF.
 
